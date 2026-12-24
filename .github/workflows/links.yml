@@ -1,0 +1,23 @@
+name: Link Checker
+
+on:
+  schedule:
+    - cron: "0 12 * * 1" # runs weekly on Mondays at 12:00 UTC
+  push:
+    paths:
+      - "README.md"
+      - "SECURITY.md"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: --verbose --no-progress --accept 200,204,403,429 './README.md' './SECURITY.md'
+          fail: true
