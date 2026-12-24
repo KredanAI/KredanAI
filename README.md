@@ -73,6 +73,10 @@ flowchart LR
 
 ---
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/KredanAI/KredanAI/output/github-snake-dark.svg" alt="Contribution Snake" width="100%" />
+</p>
+
 ### Connect
 
 <p align="center">
