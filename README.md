@@ -67,11 +67,9 @@ flowchart LR
 
 ---
 
-### Standards
+### Standards [![Link Check](https://github.com/KredanAI/KredanAI/actions/workflows/links.yml/badge.svg)](https://github.com/KredanAI/KredanAI/actions/workflows/links.yml)
 
 `Apache 2.0 / MIT` · `Zero Secrets & Zero PII` · `Docs-First` · `Deterministic Fallbacks`
-
-<img src="https://raw.githubusercontent.com/KredanAI/KredanAI/output/github-snake-dark.svg" alt="Contribution Snake" width="100%" />
 
 ### Connect
 
