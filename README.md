@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/KredanAI/KredanAI/main/KredanBanner.jpeg" alt="Kredan AI — AI Efficiency. Real Business Impact." width="100%" />
+  <img src="KredanBanner.jpeg" alt="Kredan AI — AI Efficiency. Real Business Impact." width="100%" />
 </p>
 
 <p align="center">
   <a href="https://kredan.ai">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1000&color=06B6D4&center=true&vCenter=true&width=760&lines=Enterprise+AI+Systems+%26+Workflow+Automation;Zero+Data+Retention+%E2%80%A2+Human-in-the-Loop+%E2%80%A2+Client-Owned+IP;Preparing+Our+First+Wave+of+Open-Source+Releases" alt="Kredan AI Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=06B6D4&center=true&vCenter=true&repeat=true&width=600&lines=Enterprise+AI+Systems+%26+Workflow+Automation;Zero+Data+Retention+%E2%80%A2+Human-in-the-Loop+%E2%80%A2+Client-Owned+IP;Preparing+Our+First+Wave+of+Open-Source+Releases" alt="Kredan AI Typing SVG" />
   </a>
 </p>
 
