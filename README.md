@@ -3,13 +3,15 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1200&color=06B6D4&center=true&vCenter=true&width=720&lines=Building+production-grade+AI+workflows.;Zero+data+retention.+Client-owned+IP.;Preparing+our+first+open-source+releases." alt="Typing SVG" />
+  <a href="https://kredan.ai">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1000&color=06B6D4&center=true&vCenter=true&width=760&lines=Enterprise+AI+Systems+%26+Workflow+Automation;Zero+Data+Retention+%E2%80%A2+Human-in-the-Loop+%E2%80%A2+Client-Owned+IP;Preparing+Our+First+Wave+of+Open-Source+Releases" alt="Kredan AI Typing SVG" />
+  </a>
 </p>
 
 ```text
 > status:  building first wave of open-source releases
 > focus:   agentic workflows · rag pipelines · llm evals · guardrails
-> stack:   microsoft 365 · azure · aws · google workspace · crm / erp
+> stack:   microsoft azure · aws · microsoft 365 · google workspace · crm / erp
 > license: apache-2.0 / mit (permissive, commercial-ready)
 ```
 
@@ -20,6 +22,7 @@ Kredan AI is an enterprise AI systems engineering firm. We turn model prototypes
 ### Reference Architecture Pattern
 
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#0d1117', 'primaryTextColor': '#f0f6fc', 'primaryBorderColor': '#06b6d4', 'lineColor': '#38bdf8', 'secondaryColor': '#161b22', 'tertiaryColor': '#09090b', 'fontFamily': 'JetBrains Mono, monospace', 'fontSize': '13px'}}}%%
 flowchart LR
     A["Inbound Event"] --> B["AI Classification & Guardrails"]
     B --> C{"Safety / Confidence Gate"}
@@ -38,6 +41,18 @@ flowchart LR
 | **`rag-pipelines`** | Isolated retrieval architectures with RBAC awareness and verifiable source attribution |
 | **`llm-evals`** | Regression test matrices, confidence-threshold routing, and production observability |
 | **`security-guardrails`** | Prompt-injection resilience, automated PII redaction, and spoofing/attachment quarantine |
+
+---
+
+### Core Stack & Ecosystems
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=azure,aws,cloudflare,python,ts,docker,githubactions&theme=dark" alt="Core Engineering Stack" />
+</p>
+
+- **Cloud & Productivity:** Microsoft Azure · AWS · Microsoft 365 · Google Workspace · SharePoint
+- **Collaboration & Ops:** Microsoft Teams · Slack · Jira · Zendesk
+- **CRM, ERP & Finance:** Salesforce · HubSpot · NetSuite · QuickBooks
 
 ---
 
@@ -65,3 +80,6 @@ We have no public repositories published yet—our team is actively sanitizing a
 - **Email:** [contact@kredan.ai](mailto:contact@kredan.ai)
 
 *Kredan AI is a trade name for Kredan Intelligence Inc. · Ontario, Canada*
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:0284c7,100:06b6d4&height=90&section=footer" width="100%" />
