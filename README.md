@@ -8,6 +8,10 @@
   </a>
 </p>
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090b,50:06b6d4,100:09090b&height=2" width="100%" alt="divider" />
+</p>
+
 ```text
 > status:  building first wave of open-source releases
 > focus:   agentic workflows · rag pipelines · llm evals · guardrails
@@ -22,7 +26,6 @@ Kredan AI is an enterprise AI systems engineering firm. We turn model prototypes
 ### Reference Architecture Pattern
 
 ```mermaid
-%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#0d1117', 'primaryTextColor': '#f0f6fc', 'primaryBorderColor': '#06b6d4', 'lineColor': '#38bdf8', 'secondaryColor': '#161b22', 'tertiaryColor': '#09090b', 'fontFamily': 'JetBrains Mono, monospace', 'fontSize': '13px'}}}%%
 flowchart LR
     A["Inbound Event"] --> B["AI Classification & Guardrails"]
     B --> C{"Safety / Confidence Gate"}
@@ -58,8 +61,6 @@ flowchart LR
 
 ### Open-Source Roadmap
 
-We have no public repositories published yet—our team is actively sanitizing and packaging our first wave of releases:
-
 - **Guardrail & Prompt Pattern Libraries** — Versioned templates for structured classification, PII redaction, and high-risk input quarantine.
 - **Reference Architectures** — Blueprints for event-driven, human-in-the-loop AI pipelines with SLA timeout alerting and safe fallbacks.
 - **Evaluation & Validation Suites** — Boundary-case test matrices and lightweight schema validators for stress-testing LLM routing.
@@ -74,12 +75,15 @@ We have no public repositories published yet—our team is actively sanitizing a
 
 ### Connect
 
-- **Website:** [kredan.ai](https://kredan.ai)
-- **LinkedIn:** [linkedin.com/company/kredanai](https://www.linkedin.com/company/kredanai)
-- **Approach:** [kredan.ai/approach](https://kredan.ai/approach.html)
-- **Email:** [contact@kredan.ai](mailto:contact@kredan.ai)
+<p align="center">
+  <a href="https://kredan.ai"><strong>Website</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/company/kredanai"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="https://kredan.ai/approach.html"><strong>Approach</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:contact@kredan.ai"><strong>contact@kredan.ai</strong></a>
+</p>
 
-*Kredan AI is a trade name for Kredan Intelligence Inc. · Ontario, Canada*
+<p align="center"><em>Kredan AI is a trade name for Kredan Intelligence Inc. · Ontario, Canada</em></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:0284c7,100:06b6d4&height=90&section=footer" width="100%" />
+</p>
