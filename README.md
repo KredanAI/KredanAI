@@ -71,10 +71,7 @@ flowchart LR
 
 `Apache 2.0 / MIT` · `Zero Secrets & Zero PII` · `Docs-First` · `Deterministic Fallbacks`
 
----
-<p align="center">
-  <img src="https://raw.githubusercontent.com/KredanAI/KredanAI/output/github-snake-dark.svg" alt="Contribution Snake" width="100%" />
-</p>
+<img src="https://raw.githubusercontent.com/KredanAI/KredanAI/output/github-snake-dark.svg" alt="Contribution Snake" width="100%" />
 
 ### Connect
 
